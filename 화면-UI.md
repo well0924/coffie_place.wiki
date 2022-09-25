@@ -1,4 +1,4 @@
-# 화면 UI
+# [화면 UI]
 
 - 카카오 오븐을 활용해서 만든 ui입니다. 
 
@@ -7,7 +7,7 @@
   [카카오오븐ui](https://ovenapp.io/view/EjO0ryUbmm7ObYlqlsKXqREeWQmZQH3f/msb3n)
 
 
-# 개별 화면 
+# [개별 화면] 
 
 1. 메인 페이지
 
